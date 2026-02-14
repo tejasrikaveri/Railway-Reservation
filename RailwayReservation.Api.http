@@ -1,0 +1,6 @@
+@RailwayReservation.Api_HostAddress = http://localhost:5130
+
+GET {{RailwayReservation.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
